@@ -1,0 +1,13 @@
+transaction_id,transaction_time,amount,post_code,lat,lon,population_city,merchant_lat,merchant_lon,merch,cat_id,name_1,name_2,gender,street,one_city,us_state,jobs
+tx_sample_1,2024-01-01 08:15:00,20.5,10000,40.0,-73.0,10000,40.2,-73.2,fraud_Abbott-Rogahn,entertainment,Aaron,Abbott,F,000 Jennifer Mills,Achille,AK,Academic librarian
+tx_sample_2,2024-01-02 09:15:00,57.6,10001,40.1,-73.1,10500,40.25,-73.25,fraud_Abbott-Steuber,food_dining,Adam,Adams,M,0005 Morrison Land,Acworth,AL,"Accountant, chartered"
+tx_sample_3,2024-01-03 10:15:00,94.7,10002,40.2,-73.2,11000,40.300000000000004,-73.3,fraud_Abernathy and Sons,gas_transport,Adriana,Adkins,F,00315 Ashley Valleys,Adams,AR,"Accountant, chartered certified"
+tx_sample_4,2024-01-04 11:15:00,131.8,10003,40.3,-73.3,11500,40.35,-73.35000000000001,fraud_Abbott-Rogahn,entertainment,Aaron,Abbott,M,000 Jennifer Mills,Achille,AK,Academic librarian
+tx_sample_5,2024-01-05 12:15:00,168.9,10004,40.4,-73.4,12000,40.400000000000006,-73.4,fraud_Abbott-Steuber,food_dining,Adam,Adams,F,0005 Morrison Land,Acworth,AL,"Accountant, chartered"
+tx_sample_6,2024-01-06 13:15:00,206.0,10005,40.5,-73.5,12500,40.45,-73.45,fraud_Abernathy and Sons,gas_transport,Adriana,Adkins,M,00315 Ashley Valleys,Adams,AR,"Accountant, chartered certified"
+tx_sample_7,2024-01-07 14:15:00,243.10000000000002,10006,40.6,-73.6,13000,40.5,-73.5,fraud_Abbott-Rogahn,entertainment,Aaron,Abbott,F,000 Jennifer Mills,Achille,AK,Academic librarian
+tx_sample_8,2024-01-08 15:15:00,280.2,10007,40.7,-73.7,13500,40.550000000000004,-73.55,fraud_Abbott-Steuber,food_dining,Adam,Adams,M,0005 Morrison Land,Acworth,AL,"Accountant, chartered"
+tx_sample_9,2024-01-09 16:15:00,317.3,10008,40.8,-73.8,14000,40.6,-73.60000000000001,fraud_Abernathy and Sons,gas_transport,Adriana,Adkins,F,00315 Ashley Valleys,Adams,AR,"Accountant, chartered certified"
+tx_sample_10,2024-01-01 17:15:00,354.40000000000003,10009,40.9,-73.9,14500,40.650000000000006,-73.65,fraud_Abbott-Rogahn,entertainment,Aaron,Abbott,M,000 Jennifer Mills,Achille,AK,Academic librarian
+tx_sample_11,2024-01-02 18:15:00,391.5,10010,41.0,-74.0,15000,40.7,-73.7,fraud_Abbott-Steuber,food_dining,Adam,Adams,F,0005 Morrison Land,Acworth,AL,"Accountant, chartered"
+tx_sample_12,2024-01-03 19:15:00,428.6,10011,41.1,-74.1,15500,40.75,-73.75,fraud_Abernathy and Sons,gas_transport,Adriana,Adkins,M,00315 Ashley Valleys,Adams,AR,"Accountant, chartered certified"
